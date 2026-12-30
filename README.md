@@ -1,8 +1,11 @@
+
 # 👋 Hello! I'm N Samiha Mahek
 
-Motivated and creative engineering student with a strong interest in technology and innovation. Passionate about exploring software development, database management, and microcontroller automation logic. Always learning and building functional projects to improve daily.
+Final-year B.Tech Electrical and Electronics Engineering student at G. Pulla Reddy Engineering College (Autonomous), with a CGPA of **8.83**. Interested in software development, Artificial Intelligence, Cloud Computing, and emerging technologies. I enjoy building practical projects, exploring new tools, and applying technology to solve real-world problems.
 
-🔬 **Currently:** Interning at *AI for Medical Intelligence* — an 8-week hands-on training program by GPREC in collaboration with Intel Unnati (May 2026 - ongoing).
+☁️ **Currently:** Cloud & DevOps Intern at Cynosure IT Innovations Private Limited.
+
+🤖 **Previously:** AI for Medical Intelligence Intern at EdGate Technologies through the Intel Unnati Program.
 
 ---
 
@@ -17,13 +20,30 @@ Motivated and creative engineering student with a strong interest in technology 
 ## 🎓 Academic Profile
 
 * **📌 B.Tech in Electrical and Electronics Engineering (Aug 2023 - Present)**
-  * G Pulla Reddy Engineering College (Autonomous), Kurnool | **CGPA: 8.8**
+  * G Pulla Reddy Engineering College (Autonomous), Kurnool | **CGPA: 8.83**
 * **📌 Board of Intermediate Education - AP (Jun 2021 - Mar 2023)**
   * Sri Chaitanya Junior College, Kurnool | **92.5%**
 * **📌 Board of Secondary Education - AP (Jun 2020 - Apr 2021)**
   * Sri Lakshmi High School (E.M.), Kurnool | **CGPA: 10.0**
 
 ---
+
+
+---
+
+## 💼 Internship Experience
+
+### ☁️ Cloud & DevOps Intern | Cynosure IT Innovations Pvt. Ltd.
+**December 2026 – April 2027**
+- Domain: Cloud Infrastructure & DevOps Engineering.
+- Exploring cloud infrastructure, deployment workflows, automation, and modern DevOps practices.
+
+### 🤖 AI for Medical Intelligence Intern | EdGate Technologies
+**May 2026 – July 2026**
+- Completed an 8-week hands-on internship under the Intel Unnati Program in collaboration with GPREC and Intel.
+- Developed a team-based Stroke Risk Prediction application using Machine Learning and deployed it as a Flask web application.
+- Gained exposure to Python, data preprocessing, model development, evaluation, and visualization.
+
 
 ## 🛠️ My Technical Toolbox
 
@@ -50,6 +70,10 @@ Motivated and creative engineering student with a strong interest in technology 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
+
+### ☁️ Cloud & DevOps
+Currently Exploring: Cloud Computing, AWS, Docker, CI/CD, Infrastructure as Code
+
 ---
 
 ## 📊 Live Coding Metrics
@@ -75,14 +99,18 @@ Motivated and creative engineering student with a strong interest in technology 
 
 ## 📁 Portfolio Projects Index
 
+* **🏥 [AI for Medical Intelligence Internship](https://github.com/SamihaMahek/Internship-AI-for-Medical-Intelligence-)**
+  * Core programmatic tasks and logic workflows completed during the AI for Medical Intelligence Internship program, featuring secure verification scripts and roster monitors.
+
 * **⛅ [SkyRoute - Smart Weather & Travel Planner](https://github.com/SamihaMahek/Sky-Route-Project)**
   * Developed a full-stack web application using HTML, CSS, JavaScript, and Python Flask that integrates real-time weather REST APIs to provide smart route planning and travel alerts.
 
+* **🔋 IoT-Based Intelligent Battery Management System (BMS) for Electric Mobility**
+  * Designing a microcontroller-based real-time monitoring system for multi-pack Li-ion batteries, tracking voltage, current, and temperature with relay-controlled charge switching and thermal protection (auto cooling fan/buzzer).
+  * Estimating State of Charge (voltage-based) and State of Health (degradation-based) for predictive maintenance, with data logged to ThingSpeak IoT platform and a local LCD display.
+
 * **📟 [Object Detection Radar System](https://github.com/SamihaMahek/Object-Detection-Radar-Arduino-)**
   * Designed an IoT radar system using Arduino (C) and ultrasonic sensors to scan, track, and map physical objects, streaming live data over serial communication to a terminal view.
-
-* **🏥 [AI for Medical Intelligence Internship](https://github.com/SamihaMahek/Internship-AI-for-Medical-Intelligence-)**
-  * Core programmatic tasks and logic workflows completed during the AI for Medical Intelligence Internship program, featuring secure verification scripts and roster monitors.
 
 * **⚡ [Smart Energy Meter Dashboard](https://github.com/SamihaMahek/-Smart-Energy-Meter-Dashboard)**
   * A simple Python simulation script that tracks household electricity metrics like voltage and current while calculating real-time power consumption alerts.
